@@ -18,7 +18,6 @@ public:
     Passenger(const int floor_from, const int floor_to)
         : floor_from(floor_from), floor_to(floor_to)
     {
-        _status = WAITING_FOR_ELEVATOR;
     }
 
     inline int for_elevator()
@@ -74,6 +73,6 @@ protected:
 private:
     int _for_elevator = 0;
     int _in_elevator = 0;
-    enum passenger_status _status;
+    enum passenger_status _status = WAITING_FOR_ELEVATOR;
     std::optional<Elevator *> _elevator;
 };
