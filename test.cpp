@@ -14,7 +14,6 @@ float test(int max_seconds, std::vector<Elevator *> elevators, Floor floors[], c
 {
     allocator *alloc2 = new T();
 
-    // const int no_floors = sizeof(floors) / sizeof(Floor);
     std::vector<Passenger *> passengers;
     for (int clock = 0; clock < max_seconds; clock++)
     {
@@ -33,6 +32,7 @@ float test(int max_seconds, std::vector<Elevator *> elevators, Floor floors[], c
                     {
                         continue;
                     }
+
                     Floor fj = floors[j];
                     if (select < fj.probability_to)
                     {
