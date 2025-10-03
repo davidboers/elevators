@@ -114,8 +114,8 @@ private:
 
     int clock;
 
-    static const int TIME_BETWEEN_FLOORS = 5;
-    static const int TIME_WAIT_AT_FLOOR = 5;
+    static constexpr int TIME_BETWEEN_FLOORS = 5;
+    static constexpr int TIME_WAIT_AT_FLOOR = 5;
 
     /// @brief And direction.
     void update_floor()
